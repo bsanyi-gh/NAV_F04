@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<DocumentRules documentId="NAV_F04" xmlns="https://soap.api.nav.gov.hu/definitions/model/2.0/documentRules/1.1.0" version="2.7.0">
+<DocumentRules documentId="NAV_F04" xmlns="https://soap.api.nav.gov.hu/definitions/model/2.0/documentRules/1.1.0" version="2.8.0">
     <Form formId="NAV_F04">
         <Elem name="Field_0A0001E0011ZA" type="FIELD">
             <Rules>
@@ -14022,10 +14022,6 @@
                 </Row>
                 <Row>
                     <Col>Veszprém</Col>
-                    <Col>8200</Col>
-                </Row>
-                <Row>
-                    <Col>Nagyvázsony</Col>
                     <Col>8200</Col>
                 </Row>
                 <Row>

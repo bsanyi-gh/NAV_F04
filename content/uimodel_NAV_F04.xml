@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_F04" info="Érzékeny FAJ kódos bejelentés" mainDocumentId="NAV_F04" major="2" minor="7" mukodesiMod="NORMAL" name="NAV_F04" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Érzékeny FAJ kódos bejelentés" webName="NAV_F04" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_F04" info="Érzékeny FAJ kódos bejelentés" mainDocumentId="NAV_F04" major="2" minor="8" mukodesiMod="NORMAL" name="NAV_F04" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Érzékeny FAJ kódos bejelentés" webName="NAV_F04" webOnell="false">
     <Form id="NAV_F04" name="NAV_F04" webDefaultLength="4" webInfo="Érzékeny FAJ kódos bejelentés" webName="NAV_F04">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -4280,7 +4280,6 @@
             <Value>Királyszentistván;8195</Value>
             <Value>Litér;8196</Value>
             <Value>Veszprém;8200</Value>
-            <Value>Nagyvázsony;8200</Value>
             <Value>Veszprém;8201</Value>
             <Value>Veszprém;8202</Value>
             <Value>Veszprém;8204</Value>
