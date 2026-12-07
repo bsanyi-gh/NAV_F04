@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Nyomtatvanyinfo xmlns="https://soap.api.nav.gov.hu/external/webnyk/nyomtatvanyinfo/1.0" version="2.7.0">
+    <BoritekParameter>
+        <Kulcs>bejelento</Kulcs>
+        <Ertek>//Block_120037/FieldGroup_120038/Field_0A0001I0043ZA</Ertek>
+    </BoritekParameter>
+    <BoritekParameter>
+        <Kulcs>adoszam</Kulcs>
+        <Ertek>//Block_120003/FieldGroup_120013/Field_0A0001E0001ZA</Ertek>
+    </BoritekParameter>
+    <BoritekParameter>
+        <Kulcs>adoazonosito</Kulcs>
+        <Ertek>//Block_120003/FieldGroup_120013/Field_0A0001E0002ZA</Ertek>
+    </BoritekParameter>
+    <Nyomtatvanyinformacio>
+        <Adozo>
+            <Nev>//Block_120003/FieldGroup_120013/Field_0A0001E0006ZA</Nev>
+            <Adoszam>//Block_120003/FieldGroup_120013/Field_0A0001E0001ZA</Adoszam>
+            <Adoazonosito>//Block_120003/FieldGroup_120013/Field_0A0001E0002ZA</Adoazonosito>
+        </Adozo>
+    </Nyomtatvanyinformacio>
+    <CsatolmanyInformacio>serialize(array {/*:Doc_NAV_F04/*[local-name() = ('Form_NAV_F04')]/*[starts-with(local-name(), 'Attachment')]!map {"fileId":  string(fileId),"fileName":  string(fileName),"fileSize": xs:long(string(fileSize))}},map{"method":"json"} )</CsatolmanyInformacio>
+    <KrCimzett>NAV</KrCimzett>
+</Nyomtatvanyinfo>
